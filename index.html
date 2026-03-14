@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My CV | Responsive Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="liquid-glass" data-theme="light">
+  <!-- Navigation -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg cv-navbar" id="topNav">
+      <div class="container">
+        <a class="navbar-brand" href="#intro">Virawit Kongthong</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#cvNavbar" aria-controls="cvNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="cvNavbar">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+            <li class="nav-item"><a class="nav-link nav-anchor active" href="#intro">Intro</a></li>
+            <li class="nav-item"><a class="nav-link nav-anchor" href="#contact">Contact</a></li>
+            <li class="nav-item"><a class="nav-link nav-anchor" href="#experience">Experience</a></li>
+            <li class="nav-item"><a class="nav-link nav-anchor" href="#education">Education</a></li>
+            <li class="nav-item"><a class="nav-link nav-anchor" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link nav-anchor" href="#hobby">Hobby</a></li>
+            <li class="nav-item"><a class="nav-link nav-anchor" href="#portfolio">Portfolio</a></li>
+            <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+              <button id="themeToggle" class="btn btn-sm btn-theme" type="button" aria-label="Switch to dark mode" title="Switch theme">
+                <span class="theme-icon theme-icon-moon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false">
+                    <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9"></path>
+                  </svg>
+                </span>
+                <span class="theme-icon theme-icon-sun d-none" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false">
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <path d="M12 2v2"></path>
+                    <path d="M12 20v2"></path>
+                    <path d="M4.93 4.93l1.41 1.41"></path>
+                    <path d="M17.66 17.66l1.41 1.41"></path>
+                    <path d="M2 12h2"></path>
+                    <path d="M20 12h2"></path>
+                    <path d="M4.93 19.07l1.41-1.41"></path>
+                    <path d="M17.66 6.34l1.41-1.41"></path>
+                  </svg>
+                </span>
+                <span class="visually-hidden">Toggle theme</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-4 my-lg-5">
+    <div class="row g-4">
+      <!-- Sidebar column -->
+      <aside class="col-12 col-lg-4">
+        <div class="row g-4">
+          <div class="col-12">
+            <section id="intro" class="cv-box h-100">
+              <img src="./assets/guy.jpeg" class="img-fluid profile-image mb-3" alt="Profile placeholder image">
+              <p class="eyebrow mb-2">About Me</p>
+              <h1 class="display-name">Virawit Kongthong</h1>
+              <p class="lead-text mb-0">
+                I’m a Software Engineering student focused on backend development and DevOps fundamentals. I enjoy building APIs, working with databases, and making systems reliable from development to deployment. I’m currently improving my skills in Node.js, Express, SQL, Git, Docker, and basic CI/CD workflows, and I’m looking for opportunities where I can contribute to real backend services and learn best practices in deployment and infrastructure.
+              </p>
+            </section>
+          </div>
+
+          <div class="col-12">
+            <section id="contact" class="cv-box h-100">
+              <p class="eyebrow mb-2">Get In Touch</p>
+              <h2 class="section-title">Contact</h2>
+              <p class="contact-line"><button id="copyEmailBtn" class="copy-email-btn" type="button" data-email="guykongthong@gmail.com">guykongthong@gmail.com</button></p>
+              <p class="contact-line"><a class="contact-link" href="https://github.com/guykongthong" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+              <p class="contact-line"><a class="contact-link" href="https://www.linkedin.com/in/virawit-kongthong/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+              <p class="contact-line contact-location">
+                <span class="location-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false">
+                    <path d="M12 21s-6.5-5.8-6.5-11A6.5 6.5 0 1 1 18.5 10c0 5.2-6.5 11-6.5 11z"></path>
+                    <circle cx="12" cy="10" r="2.4"></circle>
+                  </svg>
+                </span>
+                <span>Chiang Mai, Thailand</span>
+              </p>
+              <button id="contactBtn" class="btn btn-primary w-100" type="button" data-email="guykongthong@gmail.com">
+                Contact Me
+              </button>
+            </section>
+          </div>
+
+          <div class="col-12">
+            <section id="skills" class="cv-box h-100">
+              <p class="eyebrow mb-2">Capabilities</p>
+              <h2 class="section-title">Skills</h2>
+              <!-- Bootstrap progress bars -->
+              <div class="mb-3">
+                <div class="d-flex justify-content-between mb-1"><span>Node.js/Express</span><span>90%</span></div>
+                <div class="progress">
+                  <div class="progress-bar skill-bar" role="progressbar" data-progress="90" style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
+              <div class="mb-3">
+                <div class="d-flex justify-content-between mb-1"><span>Database</span><span>88%</span></div>
+                <div class="progress">
+                  <div class="progress-bar skill-bar" role="progressbar" data-progress="88" style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
+              <div class="mb-3">
+                <div class="d-flex justify-content-between mb-1"><span>Docker</span><span>90%</span></div>
+                <div class="progress">
+                  <div class="progress-bar skill-bar" role="progressbar" data-progress="78" style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
+              <div class="mb-3">
+                <div class="d-flex justify-content-between mb-1"><span>Github Actions (CI/CD)</span><span>92%</span></div>
+                <div class="progress">
+                  <div class="progress-bar skill-bar" role="progressbar" data-progress="92" style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
+              <div>
+                <div class="mb-3">
+                <div class="d-flex justify-content-between mb-1"><span>AWS EC2</span><span>92%</span></div>
+                <div class="progress">
+                  <div class="progress-bar skill-bar" role="progressbar" data-progress="92" style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
+              <div>
+                <div class="d-flex justify-content-between mb-1"><span>Linux/SSH/Nginx</span><span>80%</span></div>
+                <div class="progress">
+                  <div class="progress-bar skill-bar" role="progressbar" data-progress="80" style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <div class="col-12">
+            <section id="hobby" class="cv-box h-100">
+              <p class="eyebrow mb-2">Outside Work</p>
+              <h2 class="section-title">Hobbies</h2>
+              <div class="hobby-grid">
+                <article class="hobby-card">
+                  <span class="hobby-icon">PH</span>
+                  <h3>Photography</h3>
+                </article>
+                <article class="hobby-card">
+                  <span class="hobby-icon">RN</span>
+                  <h3>Running</h3>
+                </article>
+                <article class="hobby-card">
+                  <span class="hobby-icon">MU</span>
+                  <h3>Music</h3>
+                </article>
+                <article class="hobby-card">
+                  <span class="hobby-icon">TR</span>
+                  <h3>Badminton</h3>
+                </article>
+              </div>
+            </section>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main content column -->
+      <div class="col-12 col-lg-8">
+        <div class="row g-4">
+          <div class="col-12">
+            <section id="experience" class="cv-box">
+              <p class="eyebrow mb-2">Career Journey</p>
+              <h2 class="section-title">Experience</h2>
+
+              <article class="entry-card">
+                <div class="entry-heading">
+                  <h3>Junior Backend Developer</h3>
+                  <p class="entry-meta">CompFast | Oct 2025 - Present</p>
+                </div>
+                <ul>
+                  <li>Designed the business logic of the tournament matchmaking system.</li>
+                  <li>Built the tournament matchmaking system and ensured it met requirements.</li>
+                  <li>Ran testing on the tournament matchmaking system, before production.</li>
+                </ul>
+              </article>
+
+              <article class="entry-card">
+                <div class="entry-heading">
+                  <h3>Teaching Assistant | SE102: Abstract Data Types & Problem Solving</h3>
+                  <p class="entry-meta">Chiang Mai University | November 2025 - Present</p>
+                </div>
+                <ul>
+                  <li>Supported an English-taught international cohort (31 students) in mastering core ADTs, modular program design, and implementation strategies in Java.</li>
+                  <li>Delivered technical mentorship, evaluated coursework, and helped maintain consistent grading standards across the class.</li>
+                  <li>Provided actionable feedback on algorithmic approach and implementation trade-offs, helping students improve problem-solving structure and code quality.</li>
+                </ul>
+              </article>
+            </section>
+          </div>
+
+          <div class="col-12">
+            <section id="education" class="cv-box">
+              <p class="eyebrow mb-2">Academic Path</p>
+              <h2 class="section-title">Education</h2>
+              <article class="entry-card">
+                <h3>Chiang Mai University</h3>
+                <p class="entry-meta">Bachelor of Science in Software Engineering | June 2024 - Present</p>
+                <p class="mb-0">3.7 GPA, Photographer for the Student Council, Vice President of the faculty's Badminton Club (soon to be President), and represented the faculty at the ICPC 2025 National Coding Competition.</p>
+              </article>
+              <article class="entry-card">
+                <h3>Lanna International School</h3>
+                <p class="entry-meta">Cambrige A-Levels (Computer Science, Mathematics (Pure & Stats), Business) | 2017 - 2024</p>
+                <p class="mb-0">Graduated with Honors, was in a pop soul band with my friends, and was the Director of Photography for the Student Council.</p>
+              </article>
+            </section>
+          </div>
+
+          <div class="col-12">
+            <section id="portfolio" class="cv-box">
+              <p class="eyebrow mb-2">Selected Works</p>
+              <h2 class="section-title">Portfolio</h2>
+
+              <div id="portfolioCarousel" class="carousel slide mb-3" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                  <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                  <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                  <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                  <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                </div>
+                <div class="carousel-inner rounded-4 overflow-hidden">
+                  <div class="carousel-item active" data-project-title="Finance Portfolio Dashboard" data-project-description="Developed and designed a portfolio tracker to keep track of stocks using Twelve Data's API, with insights on interesting stocks, and portfolio forecasting.">
+                    <img src="./assets/stockboard.png" class="d-block w-100 portfolio-image" alt="Project one preview">
+                    <div class="carousel-caption d-none d-md-block">
+                      <h5>StockBoard</h5>
+                      <p>A simple dashboard to help you keep track of your stock portfolio.</p>
+                    </div>
+                  </div>
+                  <div class="carousel-item" data-project-title="Online Clothing Webstore" data-project-description="Developed a online clothing webstore as an end-of-term project." data-ui-tone="light">
+                    <img src="./assets/CORE.png" class="d-block w-100 portfolio-image portfolio-image-contain" alt="Project two preview">
+                    <div class="carousel-caption d-none d-md-block">
+                      <h5>Core&Co</h5>
+                      <p>An online clothing webstore to suit anyone's fashion needs.</p>
+                    </div>
+                  </div>
+                  <div class="carousel-item" data-project-title="R Regression & Data Analysis (Education Module Choice)" data-project-description="Used R to clean survey/course data and run regression analysis to study factors influencing students’ learning module choices for an end-of-term economics project.">
+                    <img src="./assets/R-project.jpeg" class="d-block w-100 portfolio-image" alt="Project three preview">
+                    <div class="carousel-caption d-none d-md-block">
+                      <h5>R Statistical Modeling: Course Module Selection</h5>
+                      <p>Supported an economics capstone by performing data preprocessing, regression modeling, and insight reporting in R to explain student module selection patterns.</p>
+                    </div>
+                  </div>
+                  <div class="carousel-item" data-project-title="CSV Forecasting & Visualization Tool" data-project-description="Built a Python tool that reads yearly fish sales from a CSV, visualizes trends, and generates a simple next-year forecast to predict the best-selling fish category.">
+                    <img src="./assets/pythonVisualization.jpeg" class="d-block w-100 portfolio-image" alt="Project four preview">
+                    <div class="carousel-caption d-none d-md-block">
+                      <h5>Python Forecasting & Visualization (Fish Sales)</h5>
+                      <p>Automated data loading/cleaning and plotted historical trends.</p>
+                    </div>
+                  </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#portfolioCarousel" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#portfolioCarousel" data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+
+              <!-- Project details updated from JS when carousel slide changes -->
+              <div class="project-detail" id="portfolioDetail">
+                <h3 id="portfolioTitle">Finance Portfolio Dashboard</h3>
+                <p id="portfolioDescription">Developed and designed a portfolio tracker to keep track of stocks using Twelve Data's API, with insights on interesting stocks, and portfolio forecasting.</p>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Contact feedback toast -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="contactToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="toast-header">
+        <strong class="me-auto">Contact</strong>
+        <small>Now</small>
+        <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+      <div class="toast-body">
+        Preparing your email app...
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating liquid-glass button to return to top -->
+  <button id="backToTopBtn" class="back-to-top-btn" type="button" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" focusable="false" aria-hidden="true">
+      <path d="M12 19V7"></path>
+      <path d="M6.5 12.5L12 7l5.5 5.5"></path>
+    </svg>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
